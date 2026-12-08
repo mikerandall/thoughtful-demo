@@ -9,7 +9,7 @@
     "test": "jest"
   },
   "devDependencies": {
-    "parcel": "^2.14.0"
+    "parcel": "^2.16.4"
   },
   "dependencies": {
     "jest": "^30.0.0"
